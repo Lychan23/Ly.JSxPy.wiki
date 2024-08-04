@@ -5,7 +5,7 @@
 - [Terms of Service](Terms-of-Service)
 - [Help & Support](Help-Support)
 
-*© 2024 Your Company Name. All rights reserved.*
+*© 2024 Ly-ORG. All rights reserved.*
 ---
 
 _Powered by GitHub Wiki_
